@@ -25,7 +25,7 @@ window.EXAM_CONFIG = {
 
 window.EXAM_CLUES = {
   "clue_1": {
-    "title": "Bacalah dengan saksama kutipan artikel sains populer berikut!\n\n“Tahukah kamu bagaimana air keruh di daerah terdampak banjir dapat berubah menjadi jernih hanya dengan botol bekas? Lalita, siswi berusia dua belas tahun, mengamati bahwa warga desanya kesulitan memperoleh air bersih setiap musim hujan akibat luapan lumpur sungai. Ia kemudian menyusun lapisan ijuk, pasir kuarsa, kerikil, dan arang aktif di dalam tabung paralon. Ketika air keruh dituangkan dari bagian atas, partikel lumpur tertahan oleh kerikil dan pasir, sedangkan bau serta zat pencemar diserap oleh pori-pori arang aktif. Akibatnya, air yang menetes di bagian bawah tabung menjadi jernih dan layak digunakan untuk keperluan mencuci.”",
+    "title": "Bacalah dengan saksama kutipan artikel sains populer berikut!,<br/>\n“Tahukah kamu bagaimana air keruh di daerah terdampak banjir dapat berubah menjadi jernih hanya dengan botol bekas? Lalita, siswi berusia dua belas tahun, mengamati bahwa warga desanya kesulitan memperoleh air bersih setiap musim hujan akibat luapan lumpur sungai. Ia kemudian menyusun lapisan ijuk, pasir kuarsa, kerikil, dan arang aktif di dalam tabung paralon. Ketika air keruh dituangkan dari bagian atas, partikel lumpur tertahan oleh kerikil dan pasir, sedangkan bau serta zat pencemar diserap oleh pori-pori arang aktif. Akibatnya, air yang menetes di bagian bawah tabung menjadi jernih dan layak digunakan untuk keperluan mencuci.”",
     "text": "",
     "image": null
   },
